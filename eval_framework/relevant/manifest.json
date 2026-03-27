@@ -1,5 +1,63 @@
 {
-  "generated_at": null,
-  "top5": [],
-  "archive": []
+  "generated_at": "2026-03-27T10:35:13Z",
+  "source_glob": "eval_framework/artifacts/*.applied_patch_evidence.json",
+  "latest_run": "20260327-133059",
+  "latest_files": [
+    "20260327-132210.baseline_live_report.json",
+    "20260327-133059.applied_patch_evidence.json",
+    "20260327-133059.candidate_manifest.json",
+    "20260327-133059.full_log.json",
+    "20260327-133059.runner.log",
+    "20260327-133059.runner.pid"
+  ],
+  "top5": [
+    {
+      "candidate_id": "cand-brief-3",
+      "run_id": "20260327-133059",
+      "score": 0.9444333333333333,
+      "aggregator": "worst_run_per_metric",
+      "key_gains": [
+        {
+          "metric": "brief_response",
+          "score": 1.0
+        },
+        {
+          "metric": "polite_tone",
+          "score": 1.0
+        }
+      ],
+      "key_regressions": []
+    },
+    {
+      "candidate_id": "cand-brief-1",
+      "run_id": "20260327-133059",
+      "score": 0.8888666666666666,
+      "aggregator": "worst_run_per_metric",
+      "key_gains": [
+        {
+          "metric": "polite_tone",
+          "score": 1.0
+        }
+      ],
+      "key_regressions": []
+    },
+    {
+      "candidate_id": "cand-brief-2",
+      "run_id": "20260327-133059",
+      "score": 0.8333333333333334,
+      "aggregator": "worst_run_per_metric",
+      "key_gains": [
+        {
+          "metric": "polite_tone",
+          "score": 1.0
+        }
+      ],
+      "key_regressions": [
+        {
+          "metric": "has_responded",
+          "score": 0.6667
+        }
+      ]
+    }
+  ]
 }

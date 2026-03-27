@@ -1,0 +1,18 @@
+{
+  "candidate_id": "cand-brief-2",
+  "run_id": "20260327-133059",
+  "score": 0.8333333333333334,
+  "aggregator": "worst_run_per_metric",
+  "key_gains": [
+    {
+      "metric": "polite_tone",
+      "score": 1.0
+    }
+  ],
+  "key_regressions": [
+    {
+      "metric": "has_responded",
+      "score": 0.6667
+    }
+  ]
+}
