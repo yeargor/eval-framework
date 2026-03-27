@@ -1,7 +1,9 @@
-.env
+.env*
+!.env.example
 .venv/
 __pycache__/
 *.pyc
+.idea/
 
 # eval runtime artifacts
 eval_framework/artifacts/*

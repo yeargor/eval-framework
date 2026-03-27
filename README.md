@@ -1,6 +1,7 @@
 # eval-framework
 
-Standalone eval framework extracted from `structed-ai`, with project-specific paths removed.
+![img.png](sources/img.png)
+![img_1.png](sources/img_1.png)
 
 ## Setup
 
