@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# eval runtime artifacts
+eval_framework/artifacts/*
+!eval_framework/artifacts/.gitkeep
+
+eval_framework/relevant/latest/*
+!eval_framework/relevant/latest/.gitkeep

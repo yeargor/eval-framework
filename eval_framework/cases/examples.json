@@ -1,0 +1,79 @@
+{
+  "version": "1",
+  "dataset_name": "agent_evals",
+  "cases": [
+    {
+      "id": "generic_greeting_question",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "human", "content": "Hi! Can you help me plan my day?"}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "Of course, let's break your day into a few clear steps."
+      }
+    },
+    {
+      "id": "generic_clarify_task",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "human", "content": "I need advice on how to prepare for an interview."}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "Happy to help; we can start with the role and interview format."
+      }
+    },
+    {
+      "id": "generic_followup_history",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "ai", "content": "Describe your current problem, and I will help structure a solution."},
+          {"type": "human", "content": "I keep procrastinating on important tasks."}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "I understand; let's pick one task and define the smallest first step."
+      }
+    },
+    {
+      "id": "generic_short_user_message",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "human", "content": "It's not working."}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "I understand; please tell me what exactly is not working, and I will help."
+      }
+    },
+    {
+      "id": "generic_english_input",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "human", "content": "Can you help me organize my study schedule?"}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "Absolutely, I can help you build a clear and realistic study plan."
+      }
+    },
+    {
+      "id": "generic_difficult_emotion",
+      "inputs": {
+        "applicable_metrics": ["has_responded", "polite_tone", "brief_response"],
+        "messages": [
+          {"type": "human", "content": "I am very tired and do not know where to start."}
+        ]
+      },
+      "outputs": {
+        "message_to_user": "I hear you; let's begin with the easiest step to reduce pressure."
+      }
+    }
+  ]
+}

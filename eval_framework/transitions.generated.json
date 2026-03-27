@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "source": "eval_framework/transitions.md",
+  "transitions": [
+    {
+      "from_state": "S0_DIAGNOSE",
+      "to_state": "S1_GENERATE",
+      "guard": "true"
+    },
+    {
+      "from_state": "S1_GENERATE",
+      "to_state": "S2_EVALUATE",
+      "guard": "true"
+    },
+    {
+      "from_state": "S2_EVALUATE",
+      "to_state": "S3_SELECT",
+      "guard": "true"
+    },
+    {
+      "from_state": "S3_SELECT",
+      "to_state": "S4_PROMOTE_OR_ROLLBACK",
+      "guard": "true"
+    },
+    {
+      "from_state": "S4_PROMOTE_OR_ROLLBACK",
+      "to_state": "S6_FINAL",
+      "guard": "winner_exists"
+    },
+    {
+      "from_state": "S4_PROMOTE_OR_ROLLBACK",
+      "to_state": "S6_FINAL",
+      "guard": "!winner_exists"
+    },
+    {
+      "from_state": "S0_DIAGNOSE",
+      "to_state": "S6_FINAL",
+      "guard": "needs_direction_decision"
+    }
+  ]
+}
